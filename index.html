@@ -3,7 +3,37 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>newiracraft — Mobile Apps & Digital Products</title>
+  <title>NewiraCRAFT — Founder &amp; CEO Ari Bourne | Mobile Apps &amp; Digital Products</title>
+  <meta name="description" content="NewiraCRAFT is an Australian technology company founded by Ari Bourne, Founder &amp; CEO. We craft mobile apps, software and AI-powered digital products — including Posteazi, Tap, Face Over Time and ArmourDoc." />
+  <meta name="theme-color" content="#faf8f4" />
+  <link rel="canonical" href="https://newiracraft.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="NewiraCRAFT" />
+  <meta property="og:title" content="NewiraCRAFT — Founder &amp; CEO Ari Bourne" />
+  <meta property="og:description" content="An Australian technology company crafting mobile apps, software and AI-powered digital products. Founded and led by CEO Ari Bourne." />
+  <meta property="og:url" content="https://newiracraft.com/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="NewiraCRAFT — Founder &amp; CEO Ari Bourne" />
+  <meta name="twitter:description" content="An Australian technology company crafting mobile apps, software and AI-powered digital products. Founded and led by CEO Ari Bourne." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "NewiraCRAFT",
+    "url": "https://newiracraft.com/",
+    "description": "Australian technology company developing software, mobile applications and AI-powered digital products.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "AU"
+    },
+    "founder": {
+      "@type": "Person",
+      "name": "Ari Bourne",
+      "jobTitle": "Founder & Chief Executive Officer",
+      "url": "https://newiracraft.com/#leadership"
+    }
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
   <style>
@@ -211,7 +241,7 @@
       margin-bottom: 14px;
     }
 
-    .val h3 {
+    .val h2 {
       font-family: var(--display);
       font-size: 1.25rem;
       margin-bottom: 10px;
@@ -455,6 +485,138 @@
       margin-top: 14px;
     }
 
+    /* ── ABOUT / LEADERSHIP / COMPANY ── */
+    .about-body, .leader-body, .company-body { padding: 72px 0; }
+
+    .about-lead { max-width: 780px; }
+
+    .about-lead p {
+      font-size: 0.98rem;
+      color: var(--muted);
+      line-height: 1.85;
+      margin-bottom: 16px;
+    }
+
+    .about-lead p:last-child { margin-bottom: 0; }
+
+    .leader-card {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 40px;
+      align-items: start;
+      border: 1px solid var(--border);
+      background: #fff;
+      border-radius: 3px;
+      padding: 38px 40px;
+    }
+
+    .leader-photo {
+      aspect-ratio: 1 / 1;
+      border-radius: 3px;
+      background: var(--accent-pale);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--display);
+      font-size: 3rem;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+
+    .leader-name {
+      font-family: var(--display);
+      font-size: 1.9rem;
+      line-height: 1.15;
+      margin-bottom: 4px;
+    }
+
+    .leader-role {
+      font-size: 0.75rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      margin-bottom: 18px;
+    }
+
+    .leader-bio p {
+      font-size: 0.95rem;
+      color: var(--muted);
+      line-height: 1.8;
+      margin-bottom: 14px;
+    }
+
+    .leader-bio p:last-child { margin-bottom: 0; }
+
+    .resp-section { margin-top: 48px; }
+
+    .resp-section h3 {
+      font-family: var(--display);
+      font-size: 1.4rem;
+      margin-bottom: 18px;
+    }
+
+    .resp-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      overflow: hidden;
+    }
+
+    .resp-item {
+      background: var(--warm);
+      padding: 22px 24px;
+    }
+
+    .resp-item h4 {
+      font-size: 0.72rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #a8431f;
+      margin-bottom: 6px;
+    }
+
+    .resp-item p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.65;
+      margin: 0;
+    }
+
+    .resp-item:last-child { grid-column: 1 / -1; }
+
+    .company-list {
+      border-top: 1px solid var(--border);
+      max-width: 720px;
+      margin: 0;
+    }
+
+    .company-row {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 24px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+
+    .company-row dt {
+      font-weight: 500;
+      color: var(--muted);
+      text-transform: uppercase;
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      padding-top: 3px;
+    }
+
+    .company-row dd { color: var(--ink); margin: 0; }
+    .company-row dd a { color: #a8431f; }
+
     /* ── CTA STRIP ── */
     .cta-strip {
       padding: 56px 0;
@@ -509,9 +671,13 @@
       #home .values { grid-template-columns: 1fr; }
       .apps-grid { grid-template-columns: 1fr; }
       .support-grid { grid-template-columns: 1fr; gap: 44px; }
+      .leader-card { grid-template-columns: 1fr; gap: 24px; padding: 28px 24px; }
+      .leader-photo { max-width: 160px; }
+      .resp-grid { grid-template-columns: 1fr; }
+      .company-row { grid-template-columns: 1fr; gap: 2px; }
     }
 
-    @media (max-width: 480px) {
+    @media (max-width: 640px) {
       .nav-links { display: none; }
     }
   </style>
@@ -526,12 +692,15 @@
   <div class="nav-links">
     <a href="#home">Home</a>
     <a href="#apps">Apps</a>
+    <a href="#about">About</a>
+    <a href="#leadership">Leadership</a>
     <a href="#support">Support</a>
     <a href="#privacy">Privacy</a>
     <a href="#terms">Terms</a>
   </div>
 </nav>
 
+<main>
 
 <!-- ══════════════════════════════════════════════════
      HOME
@@ -540,24 +709,24 @@
   <div class="hero-inner">
     <p class="eyebrow">Independent App Studio · Brisbane, AU</p>
     <h1>Apps built for<br><em>real people.</em></h1>
-    <p class="hero-sub">newiracraft creates mobile and web apps that make everyday tasks smarter, simpler, and more enjoyable — powered by AI.</p>
+    <p class="hero-sub">NewiraCRAFT creates mobile and web apps that make everyday tasks smarter, simpler, and more enjoyable — powered by AI.</p>
     <a href="#apps" class="btn">See Our Apps</a>
   </div>
 
   <div class="values" style="margin-top: 0;">
     <div class="val">
       <span class="val-sym">✦</span>
-      <h3>Independent</h3>
+      <h2>Independent</h2>
       <p>A small studio with focused intent — no bloat, no corporate slowdown.</p>
     </div>
     <div class="val">
       <span class="val-sym">◈</span>
-      <h3>AI-Enhanced</h3>
+      <h2>AI-Enhanced</h2>
       <p>Every product is thoughtfully powered by AI to save you time and effort.</p>
     </div>
     <div class="val">
       <span class="val-sym">◉</span>
-      <h3>Privacy First</h3>
+      <h2>Privacy First</h2>
       <p>We collect only what's needed. Your data stays yours.</p>
     </div>
   </div>
@@ -627,6 +796,109 @@
     <div class="container">
       <p>Questions about our apps or data practices?</p>
       <a href="#support" class="btn btn-ghost">Contact Support</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     ABOUT
+═══════════════════════════════════════════════════ -->
+<section id="about">
+  <div class="section-hero">
+    <div class="container">
+      <h2>About NewiraCRAFT</h2>
+      <p>An Australian technology company crafting the next generation of digital products.</p>
+    </div>
+  </div>
+
+  <div class="about-body">
+    <div class="container">
+      <div class="about-lead">
+        <p>NewiraCRAFT is an Australian technology company dedicated to crafting the next generation of digital products.</p>
+        <p>The company develops software, mobile applications and technology-driven solutions designed to address practical challenges and create new opportunities.</p>
+        <p>NewiraCRAFT's philosophy centres on innovation, independent development and transforming ideas into functional technology products.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     FOUNDER & LEADERSHIP
+═══════════════════════════════════════════════════ -->
+<section id="leadership">
+  <div class="section-hero">
+    <div class="container">
+      <h2>Founder &amp; Leadership</h2>
+      <p>The experience and responsibilities behind NewiraCRAFT's strategy, products and technology.</p>
+    </div>
+  </div>
+
+  <div class="leader-body">
+    <div class="container">
+
+      <div class="leader-card">
+        <div class="leader-photo" aria-hidden="true">AB</div>
+        <div class="leader-bio">
+          <h3 class="leader-name">Ari Bourne</h3>
+          <p class="leader-role">Founder &amp; Chief Executive Officer (CEO)</p>
+          <p>Ari Bourne is the Founder and Chief Executive Officer of NewiraCRAFT, an Australian technology company focused on developing innovative digital products, software applications and AI-powered solutions.</p>
+          <p>Ari leads the company's strategic direction, product development and business operations, overseeing the development of technology products from initial concept through to development, deployment and market launch.</p>
+          <p>Under his leadership, NewiraCRAFT focuses on building practical, accessible and innovative technology solutions, with an emphasis on mobile applications, artificial intelligence, software development and emerging technologies.</p>
+        </div>
+      </div>
+
+      <div class="resp-section">
+        <h3>Leadership &amp; Responsibilities</h3>
+        <div class="resp-grid">
+          <div class="resp-item">
+            <h4>Company Strategy</h4>
+            <p>Establishing the company's vision, strategic priorities and growth direction.</p>
+          </div>
+          <div class="resp-item">
+            <h4>Product Development</h4>
+            <p>Leading the conception, development and delivery of software and mobile applications.</p>
+          </div>
+          <div class="resp-item">
+            <h4>Technology &amp; Innovation</h4>
+            <p>Exploring and integrating emerging technologies, including artificial intelligence.</p>
+          </div>
+          <div class="resp-item">
+            <h4>Business Development</h4>
+            <p>Identifying commercial opportunities, partnerships and pathways for product growth.</p>
+          </div>
+          <div class="resp-item">
+            <h4>Operations</h4>
+            <p>Overseeing the company's technology projects, infrastructure and product launches.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     COMPANY INFORMATION
+═══════════════════════════════════════════════════ -->
+<section id="company">
+  <div class="section-hero">
+    <div class="container">
+      <h2>Company Information</h2>
+      <p>Key company details for programs, partners and investors.</p>
+    </div>
+  </div>
+
+  <div class="company-body">
+    <div class="container">
+      <dl class="company-list">
+        <div class="company-row"><dt>Company</dt><dd>NewiraCRAFT</dd></div>
+        <div class="company-row"><dt>Founder &amp; CEO</dt><dd>Ari Bourne</dd></div>
+        <div class="company-row"><dt>Location</dt><dd>Australia</dd></div>
+        <div class="company-row"><dt>Website</dt><dd><a href="https://newiracraft.com">https://newiracraft.com</a></dd></div>
+      </dl>
     </div>
   </div>
 </section>
@@ -806,7 +1078,7 @@
         <div class="doc-sec">
           <h3>11. Contact Us</h3>
           <div class="contact-block">
-            <strong>newiracraft</strong><br>
+            <strong>NewiraCRAFT</strong><br>
             Brisbane, Queensland, Australia<br>
             Email: <a href="mailto:contact@newiracraft.com">contact@newiracraft.com</a>
           </div>
@@ -903,7 +1175,7 @@
         <div class="doc-sec">
           <h3>12. Contact Us</h3>
           <div class="contact-block">
-            <strong>newiracraft</strong><br>
+            <strong>NewiraCRAFT</strong><br>
             Brisbane, Queensland, Australia<br>
             Email: <a href="mailto:contact@newiracraft.com">contact@newiracraft.com</a>
           </div>
@@ -913,6 +1185,8 @@
     </div>
   </div>
 </section>
+
+</main>
 
 
 <!-- ══════════════════════════════════════════════════
@@ -924,11 +1198,13 @@
     <nav class="footer-nav">
       <a href="#home">Home</a>
       <a href="#apps">Apps</a>
+      <a href="#about">About</a>
+      <a href="#leadership">Leadership</a>
       <a href="#support">Support</a>
       <a href="#privacy">Privacy Policy</a>
       <a href="#terms">Terms of Service</a>
     </nav>
-    <p class="footer-copy">&copy; 2025 newiracraft. All rights reserved.</p>
+    <p class="footer-copy">&copy; 2025 NewiraCRAFT. All rights reserved.</p>
   </div>
 </footer>
 
