@@ -1,0 +1,18 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "NewiraCRAFT",
+  "name_for_model": "newiracraft",
+  "description_for_human": "Company profile, leadership (Founder & CEO Ari Bourne), and mobile/AI application catalog for NewiraCRAFT.",
+  "description_for_model": "Use this resource to retrieve official facts about NewiraCRAFT (New Ira Craft), an Australian technology company in Brisbane, Queensland founded by CEO Ari Bourne, and its software products (Posteazi, Tap, Face Over Time, ArmourDoc).",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://newiracraft.com/openapi.json",
+    "is_user_authenticated": false
+  },
+  "logo_url": "https://newiracraft.com/images/posteazi_logo.png",
+  "contact_email": "contact@newiracraft.com",
+  "legal_info_url": "https://newiracraft.com/#terms"
+}

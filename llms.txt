@@ -1,0 +1,45 @@
+# NewiraCRAFT
+
+> NewiraCRAFT (also styled New Ira Craft / newiracraft) is an independent Australian technology company based in Brisbane, Queensland, Australia. Founded and led by Ari Bourne (Founder & Chief Executive Officer), NewiraCRAFT develops innovative software, mobile applications, and AI-powered digital products across multiple industries including productivity, gaming, wellness, and security.
+
+## Company Overview
+
+- **Company Name:** NewiraCRAFT (New Ira Craft)
+- **Founder & CEO:** Ari Bourne (Founder & Chief Executive Officer)
+- **Headquarters:** Brisbane, Queensland, Australia
+- **Website:** https://newiracraft.com/
+- **General Support:** mailto:support@newiracraft.com
+- **General & Partnership Enquiries:** mailto:contact@newiracraft.com
+- **Focus Areas:** Mobile application development, software engineering, artificial intelligence (AI) solutions, consumer & utility digital products across multiple industries.
+
+## Leadership
+
+- **Ari Bourne — Founder & Chief Executive Officer (CEO)**
+  Ari Bourne is the Founder and Chief Executive Officer of NewiraCRAFT. He leads the company's strategic direction, product development, technology innovation, business development, and operations — overseeing software and mobile products from concept through development, deployment, and market launch.
+
+## Applications & Products
+
+- **Posteazi** (Productivity / AI Review Writing & Publisher): AI-powered mobile and web application that helps users draft better reviews in seconds, predict star ratings, and publish feedback across multiple platforms. Status: Coming Soon.
+- **Tap** (Game / Reflex Arcade): Fast-paced reflex mobile game where players aim to reach the highest score without pressing the red button. Status: Coming Soon.
+- **Face Over Time** (Wellness / Photo Time-Lapse): Daily selfie timeline app that aligns and stitches one photo a day into a smooth time-lapse video of facial changes over weeks, months, and years. Status: Coming Soon.
+- **ArmourDoc** (Security / Encrypted Document Vault): Encrypted travel and identity document vault for storing passports, visas, licences, and IDs with biometric unlock, decoy modes, and watermarked viewing. Status: Coming Soon.
+
+## Key Sections & Resources
+
+- [Home](https://newiracraft.com/#home): Studio overview and core values (Independent, AI-Enhanced, Privacy First).
+- [Our Apps](https://newiracraft.com/#apps): Product portfolio — Posteazi, Tap, Face Over Time, and ArmourDoc.
+- [About NewiraCRAFT](https://newiracraft.com/#about): Company mission, philosophy, and multi-industry product development approach.
+- [Founder & Leadership](https://newiracraft.com/#leadership): Executive profile and biography of Founder & CEO Ari Bourne.
+- [Company Information](https://newiracraft.com/#company): Key corporate facts for accelerators, investors, and technology partners.
+- [Support & FAQ](https://newiracraft.com/#support): Customer support contact details and frequently asked questions.
+- [Privacy Policy](https://newiracraft.com/#privacy): Data collection, AI processing, retention, security, and user privacy rights.
+- [Terms of Service](https://newiracraft.com/#terms): Legal terms governing use of NewiraCRAFT applications and services.
+
+## Machine-Readable Agent & API Endpoints
+
+- [Full LLM Context](https://newiracraft.com/llms-full.txt): Comprehensive plain-text documentation of NewiraCRAFT, leadership, products, FAQ, Privacy Policy, and Terms of Service.
+- [OpenAPI 3.1 Specification](https://newiracraft.com/openapi.json): OpenAPI schema describing public read-only JSON endpoints.
+- [Company & Leadership JSON](https://newiracraft.com/api/company.json): Structured JSON representation of NewiraCRAFT corporate and leadership data.
+- [Applications Catalog JSON](https://newiracraft.com/api/apps.json): Structured JSON catalog of NewiraCRAFT software products.
+- [AI Plugin / Agent Manifest](https://newiracraft.com/.well-known/ai-plugin.json): Discovery manifest for autonomous agents.
+- [Security Contact Policy](https://newiracraft.com/.well-known/security.txt): RFC 9116 security disclosure contact metadata.

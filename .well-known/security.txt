@@ -1,0 +1,6 @@
+Contact: mailto:security@newiracraft.com
+Contact: mailto:support@newiracraft.com
+Preferred-Languages: en
+Canonical: https://newiracraft.com/.well-known/security.txt
+Policy: https://newiracraft.com/#privacy
+Expires: 2027-12-31T23:59:59.000Z

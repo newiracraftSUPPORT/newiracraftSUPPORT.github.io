@@ -1,0 +1,56 @@
+{
+  "company": "NewiraCRAFT",
+  "founderAndCeo": "Ari Bourne",
+  "count": 4,
+  "applications": [
+    {
+      "id": "posteazi",
+      "name": "Posteazi",
+      "tagline": "AI Review Writing & Publisher",
+      "category": "Productivity",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Android, iOS, Web",
+      "status": "Coming Soon",
+      "description": "Write better reviews in seconds. Posteazi uses AI to enhance your drafts, predict star ratings, and help you share feedback across multiple platforms — all from one app.",
+      "image": "https://newiracraft.com/images/posteazi_logo.png",
+      "url": "https://newiracraft.com/#app-posteazi"
+    },
+    {
+      "id": "tap",
+      "name": "Tap",
+      "tagline": "Reflex Arcade Game",
+      "category": "Game",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Android, iOS",
+      "status": "Coming Soon",
+      "description": "Reach the highest score without pressing the red button. A fast, addictive reflex game that tests your focus and reaction time.",
+      "image": "https://newiracraft.com/images/tap_feature.png",
+      "url": "https://newiracraft.com/#app-tap"
+    },
+    {
+      "id": "face-over-time",
+      "name": "Face Over Time",
+      "tagline": "Daily Selfie Time-Lapse",
+      "category": "Wellness",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android, iOS",
+      "status": "Coming Soon",
+      "description": "One selfie a day. Face Over Time stitches your daily photos into a smooth time-lapse video of your face changing over weeks, months, and years.",
+      "image": "https://newiracraft.com/images/faceovertime_feature.jpg",
+      "url": "https://newiracraft.com/#app-face-over-time"
+    },
+    {
+      "id": "armourdoc",
+      "name": "ArmourDoc",
+      "tagline": "Encrypted Travel & Identity Document Vault",
+      "category": "Security",
+      "applicationCategory": "SecurityApplication",
+      "operatingSystem": "Android, iOS",
+      "status": "Coming Soon",
+      "description": "Your travel documents, armoured. Store passports, visas, licences and IDs in an encrypted vault with biometric unlock, decoy modes, and watermarked viewing.",
+      "image": "https://newiracraft.com/images/armourdoc.png",
+      "url": "https://newiracraft.com/#app-armourdoc"
+    }
+  ],
+  "lastUpdated": "2026-12-12"
+}

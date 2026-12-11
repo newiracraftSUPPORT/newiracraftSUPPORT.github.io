@@ -1,0 +1,76 @@
+{
+  "company": {
+    "name": "NewiraCRAFT",
+    "alternateNames": [
+      "New Ira Craft",
+      "newiracraft"
+    ],
+    "type": "Australian Technology Company & Independent App Studio",
+    "description": "NewiraCRAFT (New Ira Craft) is an Australian technology company focused on developing innovative software, mobile applications and AI-powered solutions across multiple industries.",
+    "url": "https://newiracraft.com/",
+    "headquarters": {
+      "city": "Brisbane",
+      "state": "Queensland",
+      "country": "Australia",
+      "countryCode": "AU"
+    },
+    "contact": {
+      "supportEmail": "support@newiracraft.com",
+      "enquiriesEmail": "contact@newiracraft.com",
+      "responseTime": "1-2 business days"
+    },
+    "focusAreas": [
+      "Software Development",
+      "Mobile Applications (iOS & Android)",
+      "AI-Powered Solutions",
+      "Multi-Industry Digital Products"
+    ]
+  },
+  "leadership": [
+    {
+      "name": "Ari Bourne",
+      "role": "Founder & Chief Executive Officer (CEO)",
+      "jobTitle": "Founder & Chief Executive Officer",
+      "company": "NewiraCRAFT",
+      "profileUrl": "https://newiracraft.com/#leadership",
+      "biography": "Ari Bourne is the Founder and Chief Executive Officer of NewiraCRAFT (New Ira Craft), an Australian technology company focused on developing innovative software, mobile applications and AI-powered solutions. Ari leads the company's strategic direction, product development and business operations, overseeing the development of technology products across multiple industries from initial concept through to engineering, deployment and market launch.",
+      "responsibilities": [
+        {
+          "area": "Company Strategy",
+          "description": "Establishing the company's vision, strategic priorities and growth direction."
+        },
+        {
+          "area": "Product Development",
+          "description": "Leading the conception, development and delivery of software and mobile applications across multiple industries."
+        },
+        {
+          "area": "Technology & Innovation",
+          "description": "Exploring and integrating emerging technologies, including artificial intelligence."
+        },
+        {
+          "area": "Business Development",
+          "description": "Identifying commercial opportunities, partnerships and pathways for product growth."
+        },
+        {
+          "area": "Operations",
+          "description": "Overseeing the company's technology projects, infrastructure and product launches."
+        }
+      ]
+    }
+  ],
+  "links": {
+    "home": "https://newiracraft.com/#home",
+    "apps": "https://newiracraft.com/#apps",
+    "about": "https://newiracraft.com/#about",
+    "leadership": "https://newiracraft.com/#leadership",
+    "companyInfo": "https://newiracraft.com/#company",
+    "support": "https://newiracraft.com/#support",
+    "privacyPolicy": "https://newiracraft.com/#privacy",
+    "termsOfService": "https://newiracraft.com/#terms",
+    "llmsTxt": "https://newiracraft.com/llms.txt",
+    "llmsFullTxt": "https://newiracraft.com/llms-full.txt",
+    "openApiSpec": "https://newiracraft.com/openapi.json",
+    "appsEndpoint": "https://newiracraft.com/api/apps.json"
+  },
+  "lastUpdated": "2026-12-12"
+}

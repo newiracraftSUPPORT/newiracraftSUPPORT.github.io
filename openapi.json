@@ -1,0 +1,163 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "NewiraCRAFT Public Information API",
+    "version": "1.0.0",
+    "summary": "Read-only machine-readable endpoints for NewiraCRAFT company profile, leadership (Founder & CEO Ari Bourne), and application portfolio.",
+    "description": "Public static JSON API served over HTTPS by NewiraCRAFT (https://newiracraft.com). Designed for autonomous AI agents, search assistants, startup accelerator verification systems, and partner integrations. All endpoints are read-only (GET) and require no authentication.",
+    "contact": {
+      "name": "NewiraCRAFT Support & Enquiries",
+      "url": "https://newiracraft.com/#support",
+      "email": "contact@newiracraft.com"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://newiracraft.com",
+      "description": "Production HTTPS server"
+    }
+  ],
+  "paths": {
+    "/api/company.json": {
+      "get": {
+        "operationId": "getCompanyAndLeadership",
+        "summary": "Get NewiraCRAFT company profile and Founder & CEO leadership details",
+        "description": "Returns structured information about NewiraCRAFT (New Ira Craft), an Australian technology company based in Brisbane, Queensland, including Founder & Chief Executive Officer Ari Bourne's biography and responsibilities.",
+        "responses": {
+          "200": {
+            "description": "Company profile and leadership record",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["company", "leadership", "links", "lastUpdated"],
+                  "properties": {
+                    "company": {
+                      "type": "object",
+                      "properties": {
+                        "name": { "type": "string", "example": "NewiraCRAFT" },
+                        "alternateNames": {
+                          "type": "array",
+                          "items": { "type": "string" }
+                        },
+                        "type": { "type": "string" },
+                        "description": { "type": "string" },
+                        "url": { "type": "string", "format": "uri" },
+                        "headquarters": {
+                          "type": "object",
+                          "properties": {
+                            "city": { "type": "string" },
+                            "state": { "type": "string" },
+                            "country": { "type": "string" },
+                            "countryCode": { "type": "string" }
+                          }
+                        },
+                        "contact": {
+                          "type": "object",
+                          "properties": {
+                            "supportEmail": { "type": "string", "format": "email" },
+                            "enquiriesEmail": { "type": "string", "format": "email" },
+                            "responseTime": { "type": "string" }
+                          }
+                        }
+                      }
+                    },
+                    "leadership": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": { "type": "string", "example": "Ari Bourne" },
+                          "role": { "type": "string", "example": "Founder & Chief Executive Officer (CEO)" },
+                          "jobTitle": { "type": "string" },
+                          "company": { "type": "string", "example": "NewiraCRAFT" },
+                          "profileUrl": { "type": "string", "format": "uri" },
+                          "biography": { "type": "string" }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/apps.json": {
+      "get": {
+        "operationId": "getApplicationsCatalog",
+        "summary": "Get NewiraCRAFT software and mobile application catalog",
+        "description": "Returns the list of software and mobile applications developed by NewiraCRAFT: Posteazi, Tap, Face Over Time, and ArmourDoc.",
+        "responses": {
+          "200": {
+            "description": "Application portfolio catalog",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["company", "founderAndCeo", "count", "applications"],
+                  "properties": {
+                    "company": { "type": "string" },
+                    "founderAndCeo": { "type": "string" },
+                    "count": { "type": "integer" },
+                    "applications": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": { "type": "string" },
+                          "name": { "type": "string" },
+                          "tagline": { "type": "string" },
+                          "category": { "type": "string" },
+                          "applicationCategory": { "type": "string" },
+                          "operatingSystem": { "type": "string" },
+                          "status": { "type": "string" },
+                          "description": { "type": "string" },
+                          "image": { "type": "string", "format": "uri" },
+                          "url": { "type": "string", "format": "uri" }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/llms.txt": {
+      "get": {
+        "operationId": "getLlmsTxt",
+        "summary": "Get concise LLM-friendly site index (llms.txt)",
+        "responses": {
+          "200": {
+            "description": "Markdown overview following the llms.txt standard",
+            "content": {
+              "text/plain": {
+                "schema": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/llms-full.txt": {
+      "get": {
+        "operationId": "getLlmsFullTxt",
+        "summary": "Get comprehensive LLM reference document (llms-full.txt)",
+        "responses": {
+          "200": {
+            "description": "Full Markdown reference covering company, leadership, apps, FAQ, privacy policy, and terms",
+            "content": {
+              "text/plain": {
+                "schema": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

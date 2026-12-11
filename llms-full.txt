@@ -1,0 +1,137 @@
+# NewiraCRAFT — Full Machine-Readable Reference (llms-full.txt)
+
+> Comprehensive reference document for AI systems, search assistants, startup accelerator reviewers, investors, and autonomous agents inspecting https://newiracraft.com/.
+
+---
+
+## 1. Corporate Identity
+
+- **Legal / Brand Name:** NewiraCRAFT (also referenced as New Ira Craft and newiracraft)
+- **Entity Type:** Independent Australian Technology Company & Application Studio
+- **Founder & Chief Executive Officer (CEO):** Ari Bourne
+- **Location:** Brisbane, Queensland, Australia (Country: AU)
+- **Official Website:** https://newiracraft.com/
+- **Support Email:** support@newiracraft.com
+- **Enquiries & Partnerships Email:** contact@newiracraft.com
+- **Support Response SLA:** Within 1–2 business days
+
+---
+
+## 2. Executive Leadership — Meet the Founder
+
+### Ari Bourne
+- **Title:** Founder & Chief Executive Officer (CEO)
+- **Company:** NewiraCRAFT
+- **Profile URL:** https://newiracraft.com/#leadership
+
+#### Biography
+Ari Bourne is the Founder and Chief Executive Officer of NewiraCRAFT (New Ira Craft), an Australian technology company focused on developing innovative software, mobile applications, and AI-powered solutions.
+
+Ari leads the company's strategic direction, product development, and business operations, overseeing the creation of technology products from initial concept through engineering, deployment, and market launch. Under his leadership, NewiraCRAFT focuses on building and launching practical, accessible technology products across multiple industries — spanning AI-assisted productivity, mobile gaming, personal wellness, and cryptographic document security.
+
+#### Core Leadership Responsibilities
+1. **Company Strategy:** Establishing the company's vision, strategic priorities, and long-term growth direction.
+2. **Product Development:** Leading the conception, engineering, and delivery of software and mobile applications across multiple industries.
+3. **Technology & Innovation:** Exploring and integrating emerging technologies, including artificial intelligence and on-device security.
+4. **Business Development:** Identifying commercial opportunities, partnerships, and pathways for product growth.
+5. **Operations:** Overseeing the company's technology projects, infrastructure, and product launches.
+
+---
+
+## 3. Company Mission & Values
+
+NewiraCRAFT is an Australian technology company dedicated to crafting the next generation of digital products. The company develops software, mobile applications, and AI-powered solutions designed to address practical challenges and create new opportunities across multiple industries.
+
+### Core Studio Pillars
+1. **Independent:** A focused Australian studio building purposeful software without bloat or corporate slowdown.
+2. **AI-Enhanced:** Products thoughtfully integrate artificial intelligence where it genuinely saves users time and effort.
+3. **Privacy First:** Minimal data collection by design; user data is never sold.
+
+---
+
+## 4. Product Portfolio (Applications)
+
+### 4.1 Posteazi
+- **Category:** Productivity / AI Review Writing & Publisher
+- **Status:** Coming Soon
+- **Image:** https://newiracraft.com/images/posteazi_logo.png
+- **Summary:** Write better reviews in seconds. Posteazi uses AI to enhance user drafts, predict star ratings, and help users share feedback across multiple platforms — all from one application.
+
+### 4.2 Tap
+- **Category:** Game / Reflex Arcade
+- **Status:** Coming Soon
+- **Image:** https://newiracraft.com/images/tap_feature.png
+- **Summary:** Reach the highest score without pressing the red button. A fast, addictive reflex game that tests focus and reaction time.
+
+### 4.3 Face Over Time
+- **Category:** Wellness / Personal Photo Time-Lapse
+- **Status:** Coming Soon
+- **Image:** https://newiracraft.com/images/faceovertime_feature.jpg
+- **Summary:** One selfie a day. Face Over Time stitches daily photos into a smooth time-lapse video of facial changes over weeks, months, and years.
+
+### 4.4 ArmourDoc
+- **Category:** Security / Encrypted Document Vault
+- **Status:** Coming Soon
+- **Image:** https://newiracraft.com/images/armourdoc.png
+- **Summary:** Travel and identity documents, armoured. Store passports, visas, licences, and IDs in an encrypted vault featuring biometric unlock, decoy modes, and watermarked viewing.
+
+---
+
+## 5. Support & Frequently Asked Questions (FAQ)
+
+- **Support Email:** support@newiracraft.com
+- **General Enquiries:** contact@newiracraft.com
+
+### Q: How do I cancel my subscription?
+Subscriptions are managed through Apple App Store or Google Play. Open your device's subscription settings, find the app, and tap Cancel Subscription. Cancellation takes effect at the end of the current billing period.
+
+### Q: How do I delete my account and data?
+Email support@newiracraft.com with the subject "Delete My Account" from your registered email. Deletion is completed within 30 days.
+
+### Q: The app isn't working — what should I do?
+Try closing and reopening the app. If issues persist, make sure you are on the latest version from the App Store or Play Store. If still not working, email support@newiracraft.com with your device model and OS version.
+
+### Q: Can I request a refund?
+Refunds are handled by Apple or Google depending on where you purchased. Visit Apple's Report a Problem page or Google Play's refund support page to submit a request.
+
+### Q: Is my data private?
+Yes. NewiraCRAFT collects only what is needed to run the service and never sells user data.
+
+---
+
+## 6. Privacy Policy Summary (Last Updated: 1 June 2025)
+
+- **Operator:** NewiraCRAFT ("we", "us", or "our"), Brisbane, Queensland, Australia.
+- **Information Collected:**
+  - *Provided by user:* Account information (name, email, password), user-generated content (reviews, drafts, text entered), and support communications.
+  - *Collected automatically:* Usage data, device information, and log data.
+  - *Third parties:* OAuth sign-in providers (Google/Apple name and email) and payment processors (Apple App Store / Google Play — payment card details are never stored by NewiraCRAFT).
+- **AI Processing:** Certain apps use AI services (such as Google Gemini) to process submitted text (e.g., review drafts). User content is not used to train AI models without explicit consent.
+- **Data Sharing:** Personal information is never sold. Shared only with bound service providers, for legal compliance, business transfers with notice, or with explicit user consent.
+- **Data Retention:** Retained while account is active; deletion requests honoured within 30 days.
+- **Children's Privacy:** Not directed at children under 13 (or 16 where required by local law).
+- **Privacy Contact:** contact@newiracraft.com
+
+---
+
+## 7. Terms of Service Summary (Last Updated: 1 June 2025)
+
+- **Eligibility:** Minimum age 13 (or local minimum age); under 18 requires parental/guardian permission.
+- **Subscriptions:** Billed via Apple App Store or Google Play in AUD (or local currency), auto-renewing unless cancelled at least 24 hours before period end.
+- **Acceptable Use:** Prohibits unlawful use, false/defamatory content, unauthorized system access, reverse engineering, scraping, or malware.
+- **Intellectual Property:** All app code, design, branding, and trademarks are owned by NewiraCRAFT.
+- **Liability Cap:** Total liability limited to greater of amount paid in prior 12 months or AUD $100.
+- **Governing Law:** Queensland, Australia.
+- **Legal Contact:** contact@newiracraft.com
+
+---
+
+## 8. Machine-Readable Endpoints
+
+- `GET https://newiracraft.com/llms.txt` — Concise LLM directory.
+- `GET https://newiracraft.com/llms-full.txt` — Complete plain-text knowledge base.
+- `GET https://newiracraft.com/api/company.json` — Company, founder (Ari Bourne), and contact details in JSON.
+- `GET https://newiracraft.com/api/apps.json` — Product catalog in JSON.
+- `GET https://newiracraft.com/openapi.json` — OpenAPI 3.1.0 specification.
+- `GET https://newiracraft.com/.well-known/ai-plugin.json` — Agent discovery manifest.
+- `GET https://newiracraft.com/.well-known/security.txt` — Security disclosure policy.
