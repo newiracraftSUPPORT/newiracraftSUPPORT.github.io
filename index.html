@@ -1474,5 +1474,31 @@
   </div>
 </footer>
 
+<script>
+  (function () {
+    var mc = document.modelContext || navigator.modelContext;
+    if (!mc || typeof mc.registerTool !== "function") return;
+    try {
+      mc.registerTool({
+        name: "get_company_and_leadership",
+        description: "Retrieve NewiraCRAFT company profile and Founder & CEO Ari Bourne biography and leadership responsibilities.",
+        inputSchema: { type: "object", properties: {} },
+        execute: async function () {
+          var res = await fetch("/api/company.json");
+          return await res.json();
+        }
+      });
+      mc.registerTool({
+        name: "get_applications_catalog",
+        description: "Retrieve the catalog of software and mobile applications built by NewiraCRAFT (Posteazi, Tap, Face Over Time, ArmourDoc).",
+        inputSchema: { type: "object", properties: {} },
+        execute: async function () {
+          var res = await fetch("/api/apps.json");
+          return await res.json();
+        }
+      });
+    } catch (e) {}
+  })();
+</script>
 </body>
 </html>

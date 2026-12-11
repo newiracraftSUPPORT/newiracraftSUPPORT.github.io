@@ -1,0 +1,25 @@
+{
+  "serverInfo": {
+    "name": "newiracraft-mcp",
+    "title": "NewiraCRAFT Public Information MCP Server",
+    "version": "1.0.0",
+    "description": "Read-only Model Context Protocol (MCP) server providing company profile, Founder & CEO leadership details (Ari Bourne), and mobile/AI application catalog for NewiraCRAFT."
+  },
+  "endpoint": "https://newiracraft.com/mcp",
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://newiracraft.com/mcp"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    },
+    "prompts": {
+      "listChanged": false
+    }
+  }
+}

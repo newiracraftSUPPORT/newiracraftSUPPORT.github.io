@@ -1,0 +1,12 @@
+{
+    "skills":  [
+                   {
+                       "url":  "https://newiracraft.com/.well-known/agent-skills/company-info/SKILL.md",
+                       "description":  "Retrieve NewiraCRAFT corporate profile, Founder \u0026 CEO Ari Bourne leadership details, and mobile/AI application catalog.",
+                       "name":  "company-info",
+                       "digest":  "sha256:f5f36e3817626658c8e1b0760edfcac3e31b0419b26d4997a7040476ea562410",
+                       "type":  "skill-md"
+                   }
+               ],
+    "$schema":  "https://schemas.agentskills.io/discovery/0.2.0/schema.json"
+}

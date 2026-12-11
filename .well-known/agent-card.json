@@ -1,0 +1,43 @@
+{
+  "name": "NewiraCRAFT Directory Agent",
+  "version": "1.0.0",
+  "description": "Official public directory agent for NewiraCRAFT (New Ira Craft), an Australian technology company founded by CEO Ari Bourne. Provides structured company, leadership, and software product information.",
+  "url": "https://newiracraft.com/",
+  "provider": {
+    "organization": "NewiraCRAFT",
+    "url": "https://newiracraft.com/"
+  },
+  "supportedInterfaces": [
+    {
+      "url": "https://newiracraft.com/api/company.json",
+      "transport": "https",
+      "protocol": "rest"
+    },
+    {
+      "url": "https://newiracraft.com/mcp",
+      "transport": "streamable-http",
+      "protocol": "mcp"
+    }
+  ],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": ["text/plain", "application/json"],
+  "defaultOutputModes": ["application/json", "text/markdown"],
+  "skills": [
+    {
+      "id": "get-company-and-leadership",
+      "name": "Company & Leadership Lookup",
+      "description": "Returns NewiraCRAFT corporate details and Founder & Chief Executive Officer Ari Bourne's executive biography and responsibilities.",
+      "tags": ["company", "leadership", "founder", "ceo", "ari-bourne"]
+    },
+    {
+      "id": "get-applications-catalog",
+      "name": "Applications Catalog Lookup",
+      "description": "Returns NewiraCRAFT's software and mobile application portfolio: Posteazi, Tap, Face Over Time, and ArmourDoc.",
+      "tags": ["apps", "software", "posteazi", "tap", "face-over-time", "armourdoc"]
+    }
+  ]
+}
