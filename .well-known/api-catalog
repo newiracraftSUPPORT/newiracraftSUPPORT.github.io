@@ -1,0 +1,44 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://newiracraft.com/api/company.json",
+      "service-desc": [
+        {
+          "href": "https://newiracraft.com/openapi.json",
+          "type": "application/vnd.oai.openapi+json;version=3.1"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://newiracraft.com/llms.txt",
+          "type": "text/plain"
+        },
+        {
+          "href": "https://newiracraft.com/llms-full.txt",
+          "type": "text/plain"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://newiracraft.com/api/company.json",
+          "type": "application/json"
+        }
+      ]
+    },
+    {
+      "anchor": "https://newiracraft.com/api/apps.json",
+      "service-desc": [
+        {
+          "href": "https://newiracraft.com/openapi.json",
+          "type": "application/vnd.oai.openapi+json;version=3.1"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://newiracraft.com/llms.txt",
+          "type": "text/plain"
+        }
+      ]
+    }
+  ]
+}
